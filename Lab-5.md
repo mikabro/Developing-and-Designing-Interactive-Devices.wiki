@@ -12,8 +12,8 @@ b) The ADC has 10 bits according to the documentation, and that is the amount th
 a) According to the sensor documentation, the sensor works best when objects are 20cm to 150 cm away from the sensor. The voltage increases at a steady rate as the object approaches the sensor, but when the sensor is around 3 inches away from the object, the voltage decreases sharply. This roughly matches with the graph in the documentation, but the voltage seemed to taper off around at around one foot away from the sensor.
 ### Photos 
 
-![Documentation Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/documentationgraph.png)
-![Our Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/DrawingGraph.jpg)
+![Documentation Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/documentationgraph.png | width=100)
+![Our Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/DrawingGraph.jpg  | width=100)
 
 b)  
 

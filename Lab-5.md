@@ -13,7 +13,8 @@ a) According to the sensor documentation, the sensor works best when objects are
 ### Photos 
 
 ![Documentation Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/documentationgraph.png | width=100)
-![Our Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/DrawingGraph.jpg  | width=100)
+
+![Our Results](https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/DrawingGraph.jpg | width=100)
 
 b)  
 

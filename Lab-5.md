@@ -19,6 +19,6 @@ a) According to the sensor documentation, the sensor works best when objects are
 b)  
 
 ### Part C
-
+<img src="https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/FullSizeRender.jpg" width=600px>
 
 ### Part D

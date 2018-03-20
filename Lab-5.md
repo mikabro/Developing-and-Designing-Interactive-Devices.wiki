@@ -65,7 +65,7 @@ void loop() {
 <img src="https://github.com/mikabro/Developing-and-Designing-Interactive-Devices/blob/master/images/FullSizeRender.jpg" width=600px>
 
 ### Part D
-1a) [State Diagram] (https://docs.google.com/drawings/d/1Vqq6K6a8kj5xkA8btvtd5bxlY65jrDM5SdZIXTL9VEc/edit?usp=sharing)
+1a) [] (https://docs.google.com/drawings/d/1Vqq6K6a8kj5xkA8btvtd5bxlY65jrDM5SdZIXTL9VEc/edit?usp=sharing "State Diagram")
 2a) 1024 samples can be stored.
 2b) The analog inputs can be divided by 4 for a range of 0 to 255 to be stored by the EEPROM.
 3) Raspberry Pi was not used.

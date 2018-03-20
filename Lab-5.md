@@ -19,10 +19,12 @@ According to the sensor documentation, the sensor works best when objects are 20
 
 
 2. Accelerometer 
-normal: 351, 350, 427 down Y: 352, 275, 368 up X: 284, 346, 367 up Y: 354,416,350 down X: 424, 345, 356
 
-
-
+normal: 351, 350, 427 
+down Y: 352, 275, 368 
+up X: 284, 346, 367 
+up Y: 354,416,350 
+down X: 424, 345, 356
 
 ### Code
 ```
@@ -67,13 +69,14 @@ void loop() {
 ### Part D
 1a) <a href="https://docs.google.com/drawings/d/1Vqq6K6a8kj5xkA8btvtd5bxlY65jrDM5SdZIXTL9VEc/edit?usp=sharing">State Diagram</a>
 
-2a) 1024 samples can be stored.
+2a) 1024 samples can be stored in internal memory.
 
-2b) The analog inputs can be divided by 4 for a range of 0 to 255 to be stored by the EEPROM.
+2b) The analog values (0 to 1023) can be divided by 4 and mapped to a range of 0 to 255, so the data can be byte sized and able to be stored by the EEPROM.
 
 3) Raspberry Pi was not used.
 
 4) 
+### <a href="https://youtu.be/mMGPwjzVaJ8">Video</a>
 
 ### Code
 ```
@@ -239,4 +242,4 @@ void read(int key) {
   }
 }
 ```
-<a href="https://youtu.be/mMGPwjzVaJ8">Video</a>
+

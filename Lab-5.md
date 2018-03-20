@@ -1,4 +1,4 @@
-Lab 5 Questions
+Lab 5 Questions - Worked with ym434
 
 ### Part A
 
@@ -66,10 +66,15 @@ void loop() {
 
 ### Part D
 1a) <a href="https://docs.google.com/drawings/d/1Vqq6K6a8kj5xkA8btvtd5bxlY65jrDM5SdZIXTL9VEc/edit?usp=sharing">State Diagram</a>
+
 2a) 1024 samples can be stored.
+
 2b) The analog inputs can be divided by 4 for a range of 0 to 255 to be stored by the EEPROM.
+
 3) Raspberry Pi was not used.
+
 4) 
+
 ### Code
 ```
 #include <EEPROM.h>
@@ -234,3 +239,4 @@ void read(int key) {
   }
 }
 ```
+<a href="https://youtu.be/mMGPwjzVaJ8">Video</a>
